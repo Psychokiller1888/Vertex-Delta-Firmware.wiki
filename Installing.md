@@ -22,3 +22,24 @@
 - Go settings->store settings
 
 You're done!!
+
+
+## The newbie way
+- Use Octoprint to flash using the compiled firmware found in the releases.
+- Install the **Firmware Updater** plugin
+- Install avrdude. On a raspberry:
+```
+sudo apt-get update
+sudo apt-get install avrdude
+```
+- The path to avrdude in octoprint will be: `/usr/bin/avrdude`
+- Configs for the plugin:
+![https://puu.sh/CtWBi.png](https://puu.sh/CtWBi.png)
+
+- **Or use any other flashing tool for Arduino. The important part to keep in mind is that the Vertex delta is an ATmega2560 Arduino**
+- Once done, your printer will reboot, you'll see the new bootscreen.
+- If during the upload you see times out, make sure you have retrograded the **Arduino AVR Boards by Arduino** as explained in point 4. Make sure anything printer related is closed! Yes, close Cura, Repetier software and others, as they use and lock the COM ports! It's not the drivers fault!
+- On the printer, go to settings, initialize the eeprom
+- Go to control printer->vertex calibration->calibrate vertex height. This will probe the bed once for the height. It shouldn't crash in the bed, but maybe for a first try you want to have a 1-2mm protection on the bed, just to make sure. Then restart the height calibration procedure. Or don't follow that and have faith.
+- Now control printer->vertex calibration->auto calibration. This process will take some time, usually 7-10 iteration. It is important and the end result is often under 0.01mm
+- Go settings->store settings
