@@ -34,7 +34,10 @@ Let me detail the most important ones:
 - Fixed under extrusion (was ~4-6%)
 - Better auto calibration, wider area and more points. Might be slower to auto calibrate, but the result is worth it
 - Better bed leveling, more points for a better plan. Using bilinear probing
+- Better probing, introducing a delay to make sure there's not vibration after movement for the piezos
 - Menu change, reorder
 - LCD default value to 20. 40 was way to much
 - Changed loading procedure. There's no more "Insert filament until ~3cm are visible in the tube. The instructions are now to insert the filament until you see it right after the extruder.
+- Activated software retract. No need to code retracts in your slicer anymore! Everything is available on printer and fine tunable.
+- Define your probing precision directly on printer
 - Improvements on many little values here and there made possible thanks to Marlin update.
