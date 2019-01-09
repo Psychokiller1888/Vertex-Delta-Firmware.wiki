@@ -1,0 +1,1 @@
+[Useful? How about a beer for me?](https://paypal.me/Psychokiller1888)
