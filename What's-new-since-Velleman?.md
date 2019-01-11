@@ -7,7 +7,7 @@ Let me detail the most important ones:
 ## Marlin
 
 #### Marlin 1.1.9
-- Final 8 bit version, last 1.1.x version, next one will be 1.2
+- Final 8 bit version, last 1.1.x version, next one will be 2.0
 - Motion planner overhaul, resulting on better print times and results
 - Correcting delta motion feedrate
 - Added M701/702
