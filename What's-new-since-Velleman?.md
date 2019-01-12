@@ -39,5 +39,4 @@ Let me detail the most important ones:
 - LCD default value to 20. 40 was way to much
 - Changed loading procedure. There's no more "Insert filament until ~3cm are visible in the tube. The instructions are now to insert the filament until you see it right after the extruder.
 - Activated software retract. No need to code retracts in your slicer anymore! Everything is available on printer and fine tunable.
-- Define your probing precision directly on printer
 - Improvements on many little values here and there made possible thanks to Marlin update.
